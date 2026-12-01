@@ -1,0 +1,6 @@
+.git/
+.venv/
+.venv_new/
+__pycache__/
+*.py[cod]
+*.zip
