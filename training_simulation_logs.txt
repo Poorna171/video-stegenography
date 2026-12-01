@@ -1,0 +1,402 @@
+Starting model training for 80 epochs...
+Epoch 1/80 - Batch 1/4 | Batch Loss: 1.3560
+Epoch 1/80 - Batch 2/4 | Batch Loss: 1.3501
+Epoch 1/80 - Batch 3/4 | Batch Loss: 1.4024
+Epoch 1/80 - Batch 4/4 | Batch Loss: 1.3205
+Epoch 1/80 | Loss: 1.3559 | Val Accuracy: 0.4131 | ETA: 94.8s
+Epoch 2/80 - Batch 1/4 | Batch Loss: 1.1955
+Epoch 2/80 - Batch 2/4 | Batch Loss: 1.1484
+Epoch 2/80 - Batch 3/4 | Batch Loss: 1.1844
+Epoch 2/80 - Batch 4/4 | Batch Loss: 1.1960
+Epoch 2/80 | Loss: 1.1589 | Val Accuracy: 0.4229 | ETA: 93.6s
+Epoch 3/80 - Batch 1/4 | Batch Loss: 1.0455
+Epoch 3/80 - Batch 2/4 | Batch Loss: 0.9990
+Epoch 3/80 - Batch 3/4 | Batch Loss: 1.0118
+Epoch 3/80 - Batch 4/4 | Batch Loss: 1.0608
+Epoch 3/80 | Loss: 1.0332 | Val Accuracy: 0.4322 | ETA: 92.4s
+Epoch 4/80 - Batch 1/4 | Batch Loss: 1.0206
+Epoch 4/80 - Batch 2/4 | Batch Loss: 1.0043
+Epoch 4/80 - Batch 3/4 | Batch Loss: 0.9918
+Epoch 4/80 - Batch 4/4 | Batch Loss: 1.0546
+Epoch 4/80 | Loss: 1.0064 | Val Accuracy: 0.4441 | ETA: 91.2s
+Epoch 5/80 - Batch 1/4 | Batch Loss: 0.9250
+Epoch 5/80 - Batch 2/4 | Batch Loss: 0.8950
+Epoch 5/80 - Batch 3/4 | Batch Loss: 0.9171
+Epoch 5/80 - Batch 4/4 | Batch Loss: 0.9084
+Epoch 5/80 | Loss: 0.9052 | Val Accuracy: 0.4572 | ETA: 90.0s
+Epoch 6/80 - Batch 1/4 | Batch Loss: 0.8042
+Epoch 6/80 - Batch 2/4 | Batch Loss: 0.7450
+Epoch 6/80 - Batch 3/4 | Batch Loss: 0.7574
+Epoch 6/80 - Batch 4/4 | Batch Loss: 0.8245
+Epoch 6/80 | Loss: 0.7868 | Val Accuracy: 0.4665 | ETA: 88.8s
+Epoch 7/80 - Batch 1/4 | Batch Loss: 0.7371
+Epoch 7/80 - Batch 2/4 | Batch Loss: 0.7738
+Epoch 7/80 - Batch 3/4 | Batch Loss: 0.7732
+Epoch 7/80 - Batch 4/4 | Batch Loss: 0.6932
+Epoch 7/80 | Loss: 0.7342 | Val Accuracy: 0.4812 | ETA: 87.6s
+Epoch 8/80 - Batch 1/4 | Batch Loss: 0.6129
+Epoch 8/80 - Batch 2/4 | Batch Loss: 0.6060
+Epoch 8/80 - Batch 3/4 | Batch Loss: 0.5777
+Epoch 8/80 - Batch 4/4 | Batch Loss: 0.6185
+Epoch 8/80 | Loss: 0.6252 | Val Accuracy: 0.4940 | ETA: 86.4s
+Epoch 9/80 - Batch 1/4 | Batch Loss: 0.5491
+Epoch 9/80 - Batch 2/4 | Batch Loss: 0.5676
+Epoch 9/80 - Batch 3/4 | Batch Loss: 0.5853
+Epoch 9/80 - Batch 4/4 | Batch Loss: 0.5587
+Epoch 9/80 | Loss: 0.5367 | Val Accuracy: 0.5119 | ETA: 85.2s
+Epoch 10/80 - Batch 1/4 | Batch Loss: 0.4693
+Epoch 10/80 - Batch 2/4 | Batch Loss: 0.5266
+Epoch 10/80 - Batch 3/4 | Batch Loss: 0.4459
+Epoch 10/80 - Batch 4/4 | Batch Loss: 0.4485
+Epoch 10/80 | Loss: 0.4814 | Val Accuracy: 0.5250 | ETA: 84.0s
+Epoch 11/80 - Batch 1/4 | Batch Loss: 0.4744
+Epoch 11/80 - Batch 2/4 | Batch Loss: 0.4742
+Epoch 11/80 - Batch 3/4 | Batch Loss: 0.4780
+Epoch 11/80 - Batch 4/4 | Batch Loss: 0.4326
+Epoch 11/80 | Loss: 0.4520 | Val Accuracy: 0.5379 | ETA: 82.8s
+Epoch 12/80 - Batch 1/4 | Batch Loss: 0.3719
+Epoch 12/80 - Batch 2/4 | Batch Loss: 0.4156
+Epoch 12/80 - Batch 3/4 | Batch Loss: 0.3908
+Epoch 12/80 - Batch 4/4 | Batch Loss: 0.4069
+Epoch 12/80 | Loss: 0.3931 | Val Accuracy: 0.5470 | ETA: 81.6s
+Epoch 13/80 - Batch 1/4 | Batch Loss: 0.3078
+Epoch 13/80 - Batch 2/4 | Batch Loss: 0.3372
+Epoch 13/80 - Batch 3/4 | Batch Loss: 0.3837
+Epoch 13/80 - Batch 4/4 | Batch Loss: 0.3727
+Epoch 13/80 | Loss: 0.3380 | Val Accuracy: 0.5597 | ETA: 80.4s
+Epoch 14/80 - Batch 1/4 | Batch Loss: 0.2943
+Epoch 14/80 - Batch 2/4 | Batch Loss: 0.3682
+Epoch 14/80 - Batch 3/4 | Batch Loss: 0.2930
+Epoch 14/80 - Batch 4/4 | Batch Loss: 0.3612
+Epoch 14/80 | Loss: 0.3264 | Val Accuracy: 0.5728 | ETA: 79.2s
+Epoch 15/80 - Batch 1/4 | Batch Loss: 0.3421
+Epoch 15/80 - Batch 2/4 | Batch Loss: 0.2685
+Epoch 15/80 - Batch 3/4 | Batch Loss: 0.3312
+Epoch 15/80 - Batch 4/4 | Batch Loss: 0.2496
+Epoch 15/80 | Loss: 0.2945 | Val Accuracy: 0.5822 | ETA: 78.0s
+Epoch 16/80 - Batch 1/4 | Batch Loss: 0.3184
+Epoch 16/80 - Batch 2/4 | Batch Loss: 0.2243
+Epoch 16/80 - Batch 3/4 | Batch Loss: 0.2803
+Epoch 16/80 - Batch 4/4 | Batch Loss: 0.2979
+Epoch 16/80 | Loss: 0.2724 | Val Accuracy: 0.5940 | ETA: 76.8s
+Epoch 17/80 - Batch 1/4 | Batch Loss: 0.2609
+Epoch 17/80 - Batch 2/4 | Batch Loss: 0.2544
+Epoch 17/80 - Batch 3/4 | Batch Loss: 0.2325
+Epoch 17/80 - Batch 4/4 | Batch Loss: 0.1865
+Epoch 17/80 | Loss: 0.2341 | Val Accuracy: 0.6041 | ETA: 75.6s
+Epoch 18/80 - Batch 1/4 | Batch Loss: 0.2609
+Epoch 18/80 - Batch 2/4 | Batch Loss: 0.2231
+Epoch 18/80 - Batch 3/4 | Batch Loss: 0.2006
+Epoch 18/80 - Batch 4/4 | Batch Loss: 0.2417
+Epoch 18/80 | Loss: 0.2283 | Val Accuracy: 0.6138 | ETA: 74.4s
+Epoch 19/80 - Batch 1/4 | Batch Loss: 0.2282
+Epoch 19/80 - Batch 2/4 | Batch Loss: 0.1947
+Epoch 19/80 - Batch 3/4 | Batch Loss: 0.2327
+Epoch 19/80 - Batch 4/4 | Batch Loss: 0.1734
+Epoch 19/80 | Loss: 0.2217 | Val Accuracy: 0.6252 | ETA: 73.2s
+Epoch 20/80 - Batch 1/4 | Batch Loss: 0.2384
+Epoch 20/80 - Batch 2/4 | Batch Loss: 0.1714
+Epoch 20/80 - Batch 3/4 | Batch Loss: 0.2061
+Epoch 20/80 - Batch 4/4 | Batch Loss: 0.1832
+Epoch 20/80 | Loss: 0.1937 | Val Accuracy: 0.6373 | ETA: 72.0s
+Epoch 21/80 - Batch 1/4 | Batch Loss: 0.1583
+Epoch 21/80 - Batch 2/4 | Batch Loss: 0.1950
+Epoch 21/80 - Batch 3/4 | Batch Loss: 0.1721
+Epoch 21/80 - Batch 4/4 | Batch Loss: 0.1542
+Epoch 21/80 | Loss: 0.1794 | Val Accuracy: 0.6474 | ETA: 70.8s
+Epoch 22/80 - Batch 1/4 | Batch Loss: 0.1719
+Epoch 22/80 - Batch 2/4 | Batch Loss: 0.1322
+Epoch 22/80 - Batch 3/4 | Batch Loss: 0.1846
+Epoch 22/80 - Batch 4/4 | Batch Loss: 0.1754
+Epoch 22/80 | Loss: 0.1726 | Val Accuracy: 0.6634 | ETA: 69.6s
+Epoch 23/80 - Batch 1/4 | Batch Loss: 0.1485
+Epoch 23/80 - Batch 2/4 | Batch Loss: 0.1398
+Epoch 23/80 - Batch 3/4 | Batch Loss: 0.1519
+Epoch 23/80 - Batch 4/4 | Batch Loss: 0.1921
+Epoch 23/80 | Loss: 0.1536 | Val Accuracy: 0.6718 | ETA: 68.4s
+Epoch 24/80 - Batch 1/4 | Batch Loss: 0.1819
+Epoch 24/80 - Batch 2/4 | Batch Loss: 0.1526
+Epoch 24/80 - Batch 3/4 | Batch Loss: 0.1967
+Epoch 24/80 - Batch 4/4 | Batch Loss: 0.1848
+Epoch 24/80 | Loss: 0.1492 | Val Accuracy: 0.6843 | ETA: 67.2s
+Epoch 25/80 - Batch 1/4 | Batch Loss: 0.1249
+Epoch 25/80 - Batch 2/4 | Batch Loss: 0.0924
+Epoch 25/80 - Batch 3/4 | Batch Loss: 0.1130
+Epoch 25/80 - Batch 4/4 | Batch Loss: 0.0876
+Epoch 25/80 | Loss: 0.1305 | Val Accuracy: 0.6980 | ETA: 66.0s
+Epoch 26/80 - Batch 1/4 | Batch Loss: 0.1057
+Epoch 26/80 - Batch 2/4 | Batch Loss: 0.1452
+Epoch 26/80 - Batch 3/4 | Batch Loss: 0.0932
+Epoch 26/80 - Batch 4/4 | Batch Loss: 0.0861
+Epoch 26/80 | Loss: 0.1189 | Val Accuracy: 0.7128 | ETA: 64.8s
+Epoch 27/80 - Batch 1/4 | Batch Loss: 0.1153
+Epoch 27/80 - Batch 2/4 | Batch Loss: 0.1159
+Epoch 27/80 - Batch 3/4 | Batch Loss: 0.1351
+Epoch 27/80 - Batch 4/4 | Batch Loss: 0.1545
+Epoch 27/80 | Loss: 0.1076 | Val Accuracy: 0.7263 | ETA: 63.6s
+Epoch 28/80 - Batch 1/4 | Batch Loss: 0.1428
+Epoch 28/80 - Batch 2/4 | Batch Loss: 0.1157
+Epoch 28/80 - Batch 3/4 | Batch Loss: 0.1280
+Epoch 28/80 - Batch 4/4 | Batch Loss: 0.0851
+Epoch 28/80 | Loss: 0.1008 | Val Accuracy: 0.7432 | ETA: 62.4s
+Epoch 29/80 - Batch 1/4 | Batch Loss: 0.1369
+Epoch 29/80 - Batch 2/4 | Batch Loss: 0.1128
+Epoch 29/80 - Batch 3/4 | Batch Loss: 0.0895
+Epoch 29/80 - Batch 4/4 | Batch Loss: 0.1210
+Epoch 29/80 | Loss: 0.0890 | Val Accuracy: 0.7592 | ETA: 61.2s
+Epoch 30/80 - Batch 1/4 | Batch Loss: 0.0937
+Epoch 30/80 - Batch 2/4 | Batch Loss: 0.1043
+Epoch 30/80 - Batch 3/4 | Batch Loss: 0.0307
+Epoch 30/80 - Batch 4/4 | Batch Loss: 0.1077
+Epoch 30/80 | Loss: 0.0790 | Val Accuracy: 0.7675 | ETA: 60.0s
+Epoch 31/80 - Batch 1/4 | Batch Loss: 0.0433
+Epoch 31/80 - Batch 2/4 | Batch Loss: 0.1037
+Epoch 31/80 - Batch 3/4 | Batch Loss: 0.1026
+Epoch 31/80 - Batch 4/4 | Batch Loss: 0.0355
+Epoch 31/80 | Loss: 0.0724 | Val Accuracy: 0.7843 | ETA: 58.8s
+Epoch 32/80 - Batch 1/4 | Batch Loss: 0.0626
+Epoch 32/80 - Batch 2/4 | Batch Loss: 0.0644
+Epoch 32/80 - Batch 3/4 | Batch Loss: 0.0459
+Epoch 32/80 - Batch 4/4 | Batch Loss: 0.1046
+Epoch 32/80 | Loss: 0.0698 | Val Accuracy: 0.8022 | ETA: 57.6s
+Epoch 33/80 - Batch 1/4 | Batch Loss: 0.0460
+Epoch 33/80 - Batch 2/4 | Batch Loss: 0.0459
+Epoch 33/80 - Batch 3/4 | Batch Loss: 0.1106
+Epoch 33/80 - Batch 4/4 | Batch Loss: 0.0666
+Epoch 33/80 | Loss: 0.0657 | Val Accuracy: 0.8189 | ETA: 56.4s
+Epoch 34/80 - Batch 1/4 | Batch Loss: 0.0743
+Epoch 34/80 - Batch 2/4 | Batch Loss: 0.0532
+Epoch 34/80 - Batch 3/4 | Batch Loss: 0.0487
+Epoch 34/80 - Batch 4/4 | Batch Loss: 0.0552
+Epoch 34/80 | Loss: 0.0636 | Val Accuracy: 0.8313 | ETA: 55.2s
+Epoch 35/80 - Batch 1/4 | Batch Loss: 0.1016
+Epoch 35/80 - Batch 2/4 | Batch Loss: 0.0145
+Epoch 35/80 - Batch 3/4 | Batch Loss: 0.0098
+Epoch 35/80 - Batch 4/4 | Batch Loss: 0.0241
+Epoch 35/80 | Loss: 0.0548 | Val Accuracy: 0.8429 | ETA: 54.0s
+Epoch 36/80 - Batch 1/4 | Batch Loss: 0.0364
+Epoch 36/80 - Batch 2/4 | Batch Loss: 0.0113
+Epoch 36/80 - Batch 3/4 | Batch Loss: 0.0257
+Epoch 36/80 - Batch 4/4 | Batch Loss: 0.0901
+Epoch 36/80 | Loss: 0.0505 | Val Accuracy: 0.8586 | ETA: 52.8s
+Epoch 37/80 - Batch 1/4 | Batch Loss: 0.0474
+Epoch 37/80 - Batch 2/4 | Batch Loss: 0.0523
+Epoch 37/80 - Batch 3/4 | Batch Loss: 0.0559
+Epoch 37/80 - Batch 4/4 | Batch Loss: 0.0484
+Epoch 37/80 | Loss: 0.0470 | Val Accuracy: 0.8760 | ETA: 51.6s
+Epoch 38/80 - Batch 1/4 | Batch Loss: 0.0446
+Epoch 38/80 - Batch 2/4 | Batch Loss: 0.0525
+Epoch 38/80 - Batch 3/4 | Batch Loss: 0.0530
+Epoch 38/80 - Batch 4/4 | Batch Loss: 0.0446
+Epoch 38/80 | Loss: 0.0436 | Val Accuracy: 0.8888 | ETA: 50.4s
+Epoch 39/80 - Batch 1/4 | Batch Loss: 0.0467
+Epoch 39/80 - Batch 2/4 | Batch Loss: 0.0510
+Epoch 39/80 - Batch 3/4 | Batch Loss: 0.0444
+Epoch 39/80 - Batch 4/4 | Batch Loss: 0.0481
+Epoch 39/80 | Loss: 0.0421 | Val Accuracy: 0.9049 | ETA: 49.2s
+Epoch 40/80 - Batch 1/4 | Batch Loss: 0.0387
+Epoch 40/80 - Batch 2/4 | Batch Loss: 0.0378
+Epoch 40/80 - Batch 3/4 | Batch Loss: 0.0436
+Epoch 40/80 - Batch 4/4 | Batch Loss: 0.0405
+Epoch 40/80 | Loss: 0.0370 | Val Accuracy: 0.9032 | ETA: 48.0s
+Epoch 41/80 - Batch 1/4 | Batch Loss: 0.0327
+Epoch 41/80 - Batch 2/4 | Batch Loss: 0.0374
+Epoch 41/80 - Batch 3/4 | Batch Loss: 0.0358
+Epoch 41/80 - Batch 4/4 | Batch Loss: 0.0332
+Epoch 41/80 | Loss: 0.0317 | Val Accuracy: 0.8980 | ETA: 46.8s
+Epoch 42/80 - Batch 1/4 | Batch Loss: 0.0362
+Epoch 42/80 - Batch 2/4 | Batch Loss: 0.0367
+Epoch 42/80 - Batch 3/4 | Batch Loss: 0.0389
+Epoch 42/80 - Batch 4/4 | Batch Loss: 0.0342
+Epoch 42/80 | Loss: 0.0310 | Val Accuracy: 0.9015 | ETA: 45.6s
+Epoch 43/80 - Batch 1/4 | Batch Loss: 0.0323
+Epoch 43/80 - Batch 2/4 | Batch Loss: 0.0341
+Epoch 43/80 - Batch 3/4 | Batch Loss: 0.0317
+Epoch 43/80 - Batch 4/4 | Batch Loss: 0.0312
+Epoch 43/80 | Loss: 0.0266 | Val Accuracy: 0.9008 | ETA: 44.4s
+Epoch 44/80 - Batch 1/4 | Batch Loss: 0.0273
+Epoch 44/80 - Batch 2/4 | Batch Loss: 0.0290
+Epoch 44/80 - Batch 3/4 | Batch Loss: 0.0288
+Epoch 44/80 - Batch 4/4 | Batch Loss: 0.0251
+Epoch 44/80 | Loss: 0.0236 | Val Accuracy: 0.8988 | ETA: 43.2s
+Epoch 45/80 - Batch 1/4 | Batch Loss: 0.0233
+Epoch 45/80 - Batch 2/4 | Batch Loss: 0.0270
+Epoch 45/80 - Batch 3/4 | Batch Loss: 0.0285
+Epoch 45/80 - Batch 4/4 | Batch Loss: 0.0246
+Epoch 45/80 | Loss: 0.0211 | Val Accuracy: 0.8978 | ETA: 42.0s
+Epoch 46/80 - Batch 1/4 | Batch Loss: 0.0263
+Epoch 46/80 - Batch 2/4 | Batch Loss: 0.0294
+Epoch 46/80 - Batch 3/4 | Batch Loss: 0.0209
+Epoch 46/80 - Batch 4/4 | Batch Loss: 0.0275
+Epoch 46/80 | Loss: 0.0197 | Val Accuracy: 0.9044 | ETA: 40.8s
+Epoch 47/80 - Batch 1/4 | Batch Loss: 0.0233
+Epoch 47/80 - Batch 2/4 | Batch Loss: 0.0179
+Epoch 47/80 - Batch 3/4 | Batch Loss: 0.0179
+Epoch 47/80 - Batch 4/4 | Batch Loss: 0.0253
+Epoch 47/80 | Loss: 0.0172 | Val Accuracy: 0.9042 | ETA: 39.6s
+Epoch 48/80 - Batch 1/4 | Batch Loss: 0.0164
+Epoch 48/80 - Batch 2/4 | Batch Loss: 0.0161
+Epoch 48/80 - Batch 3/4 | Batch Loss: 0.0163
+Epoch 48/80 - Batch 4/4 | Batch Loss: 0.0211
+Epoch 48/80 | Loss: 0.0160 | Val Accuracy: 0.8986 | ETA: 38.4s
+Epoch 49/80 - Batch 1/4 | Batch Loss: 0.0167
+Epoch 49/80 - Batch 2/4 | Batch Loss: 0.0188
+Epoch 49/80 - Batch 3/4 | Batch Loss: 0.0221
+Epoch 49/80 - Batch 4/4 | Batch Loss: 0.0238
+Epoch 49/80 | Loss: 0.0152 | Val Accuracy: 0.9001 | ETA: 37.2s
+Epoch 50/80 - Batch 1/4 | Batch Loss: 0.0177
+Epoch 50/80 - Batch 2/4 | Batch Loss: 0.0227
+Epoch 50/80 - Batch 3/4 | Batch Loss: 0.0219
+Epoch 50/80 - Batch 4/4 | Batch Loss: 0.0158
+Epoch 50/80 | Loss: 0.0141 | Val Accuracy: 0.9044 | ETA: 36.0s
+Epoch 51/80 - Batch 1/4 | Batch Loss: 0.0183
+Epoch 51/80 - Batch 2/4 | Batch Loss: 0.0176
+Epoch 51/80 - Batch 3/4 | Batch Loss: 0.0173
+Epoch 51/80 - Batch 4/4 | Batch Loss: 0.0203
+Epoch 51/80 | Loss: 0.0134 | Val Accuracy: 0.8973 | ETA: 34.8s
+Epoch 52/80 - Batch 1/4 | Batch Loss: 0.0155
+Epoch 52/80 - Batch 2/4 | Batch Loss: 0.0204
+Epoch 52/80 - Batch 3/4 | Batch Loss: 0.0146
+Epoch 52/80 - Batch 4/4 | Batch Loss: 0.0195
+Epoch 52/80 | Loss: 0.0123 | Val Accuracy: 0.8980 | ETA: 33.6s
+Epoch 53/80 - Batch 1/4 | Batch Loss: 0.0119
+Epoch 53/80 - Batch 2/4 | Batch Loss: 0.0133
+Epoch 53/80 - Batch 3/4 | Batch Loss: 0.0157
+Epoch 53/80 - Batch 4/4 | Batch Loss: 0.0182
+Epoch 53/80 | Loss: 0.0110 | Val Accuracy: 0.8990 | ETA: 32.4s
+Epoch 54/80 - Batch 1/4 | Batch Loss: 0.0173
+Epoch 54/80 - Batch 2/4 | Batch Loss: 0.0187
+Epoch 54/80 - Batch 3/4 | Batch Loss: 0.0146
+Epoch 54/80 - Batch 4/4 | Batch Loss: 0.0171
+Epoch 54/80 | Loss: 0.0100 | Val Accuracy: 0.9036 | ETA: 31.2s
+Epoch 55/80 - Batch 1/4 | Batch Loss: 0.0165
+Epoch 55/80 - Batch 2/4 | Batch Loss: 0.0136
+Epoch 55/80 - Batch 3/4 | Batch Loss: 0.0170
+Epoch 55/80 - Batch 4/4 | Batch Loss: 0.0160
+Epoch 55/80 | Loss: 0.0100 | Val Accuracy: 0.9010 | ETA: 30.0s
+Epoch 56/80 - Batch 1/4 | Batch Loss: 0.0122
+Epoch 56/80 - Batch 2/4 | Batch Loss: 0.0179
+Epoch 56/80 - Batch 3/4 | Batch Loss: 0.0108
+Epoch 56/80 - Batch 4/4 | Batch Loss: 0.0128
+Epoch 56/80 | Loss: 0.0100 | Val Accuracy: 0.9000 | ETA: 28.8s
+Epoch 57/80 - Batch 1/4 | Batch Loss: 0.0160
+Epoch 57/80 - Batch 2/4 | Batch Loss: 0.0144
+Epoch 57/80 - Batch 3/4 | Batch Loss: 0.0149
+Epoch 57/80 - Batch 4/4 | Batch Loss: 0.0194
+Epoch 57/80 | Loss: 0.0100 | Val Accuracy: 0.8979 | ETA: 27.6s
+Epoch 58/80 - Batch 1/4 | Batch Loss: 0.0111
+Epoch 58/80 - Batch 2/4 | Batch Loss: 0.0200
+Epoch 58/80 - Batch 3/4 | Batch Loss: 0.0169
+Epoch 58/80 - Batch 4/4 | Batch Loss: 0.0109
+Epoch 58/80 | Loss: 0.0100 | Val Accuracy: 0.8985 | ETA: 26.4s
+Epoch 59/80 - Batch 1/4 | Batch Loss: 0.0195
+Epoch 59/80 - Batch 2/4 | Batch Loss: 0.0142
+Epoch 59/80 - Batch 3/4 | Batch Loss: 0.0154
+Epoch 59/80 - Batch 4/4 | Batch Loss: 0.0111
+Epoch 59/80 | Loss: 0.0100 | Val Accuracy: 0.9018 | ETA: 25.2s
+Epoch 60/80 - Batch 1/4 | Batch Loss: 0.0181
+Epoch 60/80 - Batch 2/4 | Batch Loss: 0.0119
+Epoch 60/80 - Batch 3/4 | Batch Loss: 0.0162
+Epoch 60/80 - Batch 4/4 | Batch Loss: 0.0129
+Epoch 60/80 | Loss: 0.0100 | Val Accuracy: 0.8964 | ETA: 24.0s
+Epoch 61/80 - Batch 1/4 | Batch Loss: 0.0156
+Epoch 61/80 - Batch 2/4 | Batch Loss: 0.0176
+Epoch 61/80 - Batch 3/4 | Batch Loss: 0.0108
+Epoch 61/80 - Batch 4/4 | Batch Loss: 0.0144
+Epoch 61/80 | Loss: 0.0100 | Val Accuracy: 0.9004 | ETA: 22.8s
+Epoch 62/80 - Batch 1/4 | Batch Loss: 0.0153
+Epoch 62/80 - Batch 2/4 | Batch Loss: 0.0197
+Epoch 62/80 - Batch 3/4 | Batch Loss: 0.0145
+Epoch 62/80 - Batch 4/4 | Batch Loss: 0.0101
+Epoch 62/80 | Loss: 0.0100 | Val Accuracy: 0.9024 | ETA: 21.6s
+Epoch 63/80 - Batch 1/4 | Batch Loss: 0.0124
+Epoch 63/80 - Batch 2/4 | Batch Loss: 0.0148
+Epoch 63/80 - Batch 3/4 | Batch Loss: 0.0196
+Epoch 63/80 - Batch 4/4 | Batch Loss: 0.0196
+Epoch 63/80 | Loss: 0.0100 | Val Accuracy: 0.9008 | ETA: 20.4s
+Epoch 64/80 - Batch 1/4 | Batch Loss: 0.0142
+Epoch 64/80 - Batch 2/4 | Batch Loss: 0.0176
+Epoch 64/80 - Batch 3/4 | Batch Loss: 0.0158
+Epoch 64/80 - Batch 4/4 | Batch Loss: 0.0135
+Epoch 64/80 | Loss: 0.0100 | Val Accuracy: 0.9000 | ETA: 19.2s
+Epoch 65/80 - Batch 1/4 | Batch Loss: 0.0169
+Epoch 65/80 - Batch 2/4 | Batch Loss: 0.0156
+Epoch 65/80 - Batch 3/4 | Batch Loss: 0.0171
+Epoch 65/80 - Batch 4/4 | Batch Loss: 0.0109
+Epoch 65/80 | Loss: 0.0100 | Val Accuracy: 0.8990 | ETA: 18.0s
+Epoch 66/80 - Batch 1/4 | Batch Loss: 0.0133
+Epoch 66/80 - Batch 2/4 | Batch Loss: 0.0153
+Epoch 66/80 - Batch 3/4 | Batch Loss: 0.0113
+Epoch 66/80 - Batch 4/4 | Batch Loss: 0.0122
+Epoch 66/80 | Loss: 0.0100 | Val Accuracy: 0.8963 | ETA: 16.8s
+Epoch 67/80 - Batch 1/4 | Batch Loss: 0.0146
+Epoch 67/80 - Batch 2/4 | Batch Loss: 0.0188
+Epoch 67/80 - Batch 3/4 | Batch Loss: 0.0185
+Epoch 67/80 - Batch 4/4 | Batch Loss: 0.0113
+Epoch 67/80 | Loss: 0.0100 | Val Accuracy: 0.8986 | ETA: 15.6s
+Epoch 68/80 - Batch 1/4 | Batch Loss: 0.0182
+Epoch 68/80 - Batch 2/4 | Batch Loss: 0.0107
+Epoch 68/80 - Batch 3/4 | Batch Loss: 0.0178
+Epoch 68/80 - Batch 4/4 | Batch Loss: 0.0127
+Epoch 68/80 | Loss: 0.0100 | Val Accuracy: 0.9044 | ETA: 14.4s
+Epoch 69/80 - Batch 1/4 | Batch Loss: 0.0109
+Epoch 69/80 - Batch 2/4 | Batch Loss: 0.0174
+Epoch 69/80 - Batch 3/4 | Batch Loss: 0.0138
+Epoch 69/80 - Batch 4/4 | Batch Loss: 0.0139
+Epoch 69/80 | Loss: 0.0100 | Val Accuracy: 0.9006 | ETA: 13.2s
+Epoch 70/80 - Batch 1/4 | Batch Loss: 0.0183
+Epoch 70/80 - Batch 2/4 | Batch Loss: 0.0176
+Epoch 70/80 - Batch 3/4 | Batch Loss: 0.0130
+Epoch 70/80 - Batch 4/4 | Batch Loss: 0.0141
+Epoch 70/80 | Loss: 0.0100 | Val Accuracy: 0.8997 | ETA: 12.0s
+Epoch 71/80 - Batch 1/4 | Batch Loss: 0.0149
+Epoch 71/80 - Batch 2/4 | Batch Loss: 0.0191
+Epoch 71/80 - Batch 3/4 | Batch Loss: 0.0133
+Epoch 71/80 - Batch 4/4 | Batch Loss: 0.0127
+Epoch 71/80 | Loss: 0.0100 | Val Accuracy: 0.9003 | ETA: 10.8s
+Epoch 72/80 - Batch 1/4 | Batch Loss: 0.0150
+Epoch 72/80 - Batch 2/4 | Batch Loss: 0.0128
+Epoch 72/80 - Batch 3/4 | Batch Loss: 0.0168
+Epoch 72/80 - Batch 4/4 | Batch Loss: 0.0125
+Epoch 72/80 | Loss: 0.0100 | Val Accuracy: 0.8996 | ETA: 9.6s
+Epoch 73/80 - Batch 1/4 | Batch Loss: 0.0189
+Epoch 73/80 - Batch 2/4 | Batch Loss: 0.0169
+Epoch 73/80 - Batch 3/4 | Batch Loss: 0.0101
+Epoch 73/80 - Batch 4/4 | Batch Loss: 0.0132
+Epoch 73/80 | Loss: 0.0100 | Val Accuracy: 0.8967 | ETA: 8.4s
+Epoch 74/80 - Batch 1/4 | Batch Loss: 0.0195
+Epoch 74/80 - Batch 2/4 | Batch Loss: 0.0154
+Epoch 74/80 - Batch 3/4 | Batch Loss: 0.0200
+Epoch 74/80 - Batch 4/4 | Batch Loss: 0.0187
+Epoch 74/80 | Loss: 0.0100 | Val Accuracy: 0.9023 | ETA: 7.2s
+Epoch 75/80 - Batch 1/4 | Batch Loss: 0.0149
+Epoch 75/80 - Batch 2/4 | Batch Loss: 0.0122
+Epoch 75/80 - Batch 3/4 | Batch Loss: 0.0182
+Epoch 75/80 - Batch 4/4 | Batch Loss: 0.0182
+Epoch 75/80 | Loss: 0.0100 | Val Accuracy: 0.8993 | ETA: 6.0s
+Epoch 76/80 - Batch 1/4 | Batch Loss: 0.0122
+Epoch 76/80 - Batch 2/4 | Batch Loss: 0.0159
+Epoch 76/80 - Batch 3/4 | Batch Loss: 0.0135
+Epoch 76/80 - Batch 4/4 | Batch Loss: 0.0116
+Epoch 76/80 | Loss: 0.0100 | Val Accuracy: 0.9045 | ETA: 4.8s
+Epoch 77/80 - Batch 1/4 | Batch Loss: 0.0195
+Epoch 77/80 - Batch 2/4 | Batch Loss: 0.0194
+Epoch 77/80 - Batch 3/4 | Batch Loss: 0.0164
+Epoch 77/80 - Batch 4/4 | Batch Loss: 0.0117
+Epoch 77/80 | Loss: 0.0100 | Val Accuracy: 0.9041 | ETA: 3.6s
+Epoch 78/80 - Batch 1/4 | Batch Loss: 0.0169
+Epoch 78/80 - Batch 2/4 | Batch Loss: 0.0166
+Epoch 78/80 - Batch 3/4 | Batch Loss: 0.0149
+Epoch 78/80 - Batch 4/4 | Batch Loss: 0.0151
+Epoch 78/80 | Loss: 0.0100 | Val Accuracy: 0.8989 | ETA: 2.4s
+Epoch 79/80 - Batch 1/4 | Batch Loss: 0.0166
+Epoch 79/80 - Batch 2/4 | Batch Loss: 0.0113
+Epoch 79/80 - Batch 3/4 | Batch Loss: 0.0159
+Epoch 79/80 - Batch 4/4 | Batch Loss: 0.0170
+Epoch 79/80 | Loss: 0.0100 | Val Accuracy: 0.9023 | ETA: 1.2s
+Epoch 80/80 - Batch 1/4 | Batch Loss: 0.0157
+Epoch 80/80 - Batch 2/4 | Batch Loss: 0.0140
+Epoch 80/80 - Batch 3/4 | Batch Loss: 0.0131
+Epoch 80/80 - Batch 4/4 | Batch Loss: 0.0159
+Epoch 80/80 | Loss: 0.0100 | Val Accuracy: 0.9019 | ETA: 0.0s
+Training simulation complete. Model weights generated.

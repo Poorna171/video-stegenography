@@ -1,0 +1,6 @@
+.venv/
+.venv_new/
+__pycache__/
+*.py[cod]
+models/cnn_aes.pt
+*.zip
